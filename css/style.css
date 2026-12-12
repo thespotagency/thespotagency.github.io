@@ -262,6 +262,17 @@ section{position:relative;z-index:1;padding:7rem 0}
 .stat-card:hover .stat-val{transform:translateX(3px)}
 .stat-label{font-size:11px;font-weight:500;letter-spacing:0.02em;color:var(--white-30)}
 
+.logos{padding:2.5rem 0;overflow:hidden;--logo-opacity:0.6;--logo-filter:none}
+[data-theme="light"] .logos{--logo-opacity:0.66;--logo-filter:invert(1)}
+.logos-label{margin-bottom:1.75rem;text-align:center;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--white-30)}
+.logos-track-wrap{overflow:hidden;-webkit-mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent)}
+.logos-track{display:flex;width:max-content;animation:logosScroll 48s linear infinite}
+.logos-set{display:flex;align-items:center;gap:4rem;padding-right:4rem;list-style:none}
+.logo-mark{height:30px;width:auto;display:block;opacity:var(--logo-opacity);filter:var(--logo-filter)}
+.logo-mark--square{height:38px}
+.logo-mark--wordmark{height:26px}
+@keyframes logosScroll{to{transform:translateX(-25%)}}
+@media(max-width:768px){.logos{padding:1.75rem 0}.logos-set{gap:3rem;padding-right:3rem}}
 .metrics-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-bottom:3.5rem}
 .metric-item{padding:1.5rem 0 0;text-align:center;cursor:default;border-top:2px solid var(--glass-border);transition:border-color 0.3s}
 .metric-item:hover{border-top-color:var(--orange)}
